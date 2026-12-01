@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixel Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Page Header -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Pixel Gallery</h1>
+      <p class="site-subtitle">Discover beautiful photography.</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Category Filter Navigation -->
+    <nav class="filter-bar" aria-label="Gallery categories">
+      <button type="button" class="filter-btn active" data-category="All" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn" data-category="Nature" aria-pressed="false">Nature</button>
+      <button type="button" class="filter-btn" data-category="Architecture" aria-pressed="false">Architecture</button>
+      <button type="button" class="filter-btn" data-category="Technology" aria-pressed="false">Technology</button>
+    </nav>
+
+    <!-- Responsive Image Grid -->
+    <section id="galleryGrid" class="gallery-grid" aria-label="Photo gallery">
+      <!-- Gallery items are rendered dynamically by script.js -->
+    </section>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Pixel Gallery &middot; Curated photography collection</p>
+    </div>
+  </footer>
+
+  <!-- Image Preview Modal -->
+  <div
+    id="imageModal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-content">
+      <button
+        type="button"
+        id="closeModalBtn"
+        class="modal-close"
+        aria-label="Close image preview"
+      >
+        &times;
+      </button>
+
+      <figure class="modal-figure">
+        <div class="modal-image-wrapper">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <figcaption class="modal-caption">
+          <div>
+            <h2 id="modalTitle" class="modal-title"></h2>
+            <p id="modalCategory" class="modal-category"></p>
+          </div>
+          <span id="modalCounter" class="modal-counter"></span>
+        </figcaption>
+      </figure>
+
+      <div class="modal-controls">
+        <button type="button" id="prevBtn" class="nav-btn">Previous</button>
+        <button type="button" id="nextBtn" class="nav-btn">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
